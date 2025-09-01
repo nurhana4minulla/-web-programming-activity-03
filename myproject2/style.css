@@ -1,0 +1,110 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f7f6; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    color: #333;
+}
+
+.container {
+    background-color: #ffffff; 
+    padding: 30px 40px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 500px;
+    box-sizing: border-box;
+}
+
+h2 {
+    text-align: center;
+    color: #2e7d32; 
+    margin-bottom: 25px;
+}
+
+.form-grp {
+    margin-bottom: 20px;
+}
+
+.form-grp label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: #555;
+}
+
+.form-grp input[type="text"],
+.form-grp input[type="number"],
+.form-grp input[type="date"],
+.form-grp select {
+    width: calc(100% - 20px); 
+    padding: 12px 10px;
+    border: 1px solid #c8e6c9; 
+    border-radius: 6px;
+    font-size: 16px;
+    transition: border-color 0.3s ease;
+    box-sizing: border-box;
+}
+
+.form-grp input[type="text"]:focus,
+.form-grp input[type="number"]:focus,
+.form-grp input[type="date"]:focus,
+.form-grp select:focus {
+    border-color: #4caf50;
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(76, 175, 80, 0.2);
+}
+
+.form-grp input[type="radio"] {
+    margin-right: 5px;
+    margin-left: 15px;
+}
+
+.form-grp input[type="radio"]:first-of-type {
+    margin-right: 5px;
+    margin-left: 15px;
+}
+
+.error {
+    color: #d32f2f; 
+    font-size: 14px;
+    margin-top: 5px;
+}
+
+.btn {
+    text-align: center;
+    margin-top: 30px;
+}
+
+.btn input[type="submit"] {
+    background-color: #4caf50; 
+    color: white;
+    padding: 14px 25px;
+    border: none;
+    border-radius: 6px;
+    font-size: 18px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    
+}
+
+.btn input[type="submit"]:hover {
+    background-color: #388e3c; 
+    transform: translateY(-2px);
+}
+
+.form-grp select {
+    background-position: right 10px center;
+    background-size: 12px;
+    padding-right: 30px; 
+}
